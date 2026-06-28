@@ -2,13 +2,13 @@
 
 VENUS SKIN by Ester Shilin is a premium boutique aesthetic clinic in Rishon LeZion, Israel, specializing in advanced skin rehabilitation and rejuvenation for women aged 18–40. The brand identity blends clinical precision with feminine elegance — positioning itself as a high-end, science-driven destination for complex skin concerns such as active acne, post-acne scarring, and pigmentation, using cutting-edge technologies including RF and electroporation. The clinic offers a full-spectrum experience under one roof: clinical facial treatments alongside aesthetic body services like laser hair removal and spray tanning. The brand voice is confident, warm, and authoritative — conveying the feel of an international premium clinic with deeply personalized, individualized care for every patient.
 
-Source: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app
+Source: https://example.com
 
 ---
 
 ## עור ללא רבב מתחיל כאן — VENUS SKIN by Ester Shilin
 
-URL: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app
+URL: https://example.com
 Description: מרפאת בוטיק לשיקום עור מדעי בראשון לציון. טיפול פנים לאקנה ופוסט אקנה, פיגמנטציה וחידוש RF בהתאמה אישית. בואי לגלות את הגרסה הזוהרת שלך.
 
 עור ללא רבב מתחיל כאן — VENUS SKIN by Ester Shilin
@@ -543,7 +543,7 @@ Description: מרפאת בוטיק לשיקום עור מדעי בראשון ל�
 
 ## הטיפול שישנה את העור שלך מחר — VENUS SKIN by Ester Shilin
 
-URL: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/treatments
+URL: https://example.com/treatments
 Description: מגוון טיפולים קליניים ואסתטיים תחת קורת גג אחת: מטיפול פיגמנטציה ואנטי אייג&#39;ינג מקצועי ועד הסרת שיער לנערות בראשון לציון. קבעי את המהפך שלך עוד היום.
 
 הטיפול שישנה את העור שלך מחר — VENUS SKIN by Ester Shilin
@@ -1256,7 +1256,7 @@ Description: מגוון טיפולים קליניים ואסתטיים תחת ק
 
 ## הדיוק המדעי מאחורי הזוהר — VENUS SKIN by Ester Shilin
 
-URL: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את אסתר שילין והפילוסופיה שמאחורי הקליניקה: שילוב נדיר של טכנולוגיות RF ואלקטרופורציה עם יחס אישי וחום אנושי. כי מגיע לך טיפול ברמה בינלאומית.
 
 הדיוק המדעי מאחורי הזוהר — VENUS SKIN by Ester Shilin
@@ -1649,7 +1649,7 @@ VENUS SKIN by Ester Shilin מציעה חוויית טיפול אינטימית �
 
 ## הצעד הראשון לעור חלומי — VENUS SKIN by Ester Shilin
 
-URL: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנה להתחיל את המסע שלך לעור מושלם? השאירי פרטים ונחזור אלייך עם תוכנית טיפולית מותאמת אישית. צרי קשר עם VENUS SKIN בראשון לציון עוד היום.
 
 הצעד הראשון לעור חלומי — VENUS SKIN by Ester Shilin
@@ -1997,7 +1997,7 @@ VENUS SKIN by Ester Shilin ממוקמת במיקום מרכזי ונגיש בר�
 
 ## מדיניות פרטיות
 
-URL: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2262,7 +2262,7 @@ VENUS SKIN by Ester Shilin ("החברה", "אנו", "שלנו") מחויבת ל�
 
 ## הצהרת נגישות
 
-URL: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2536,7 +2536,7 @@ VENUS SKIN by Ester Shilin מחויבת להנגיש את השירותים לכ�
 
 ## תנאי שימוש
 
-URL: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2829,7 +2829,7 @@ VENUS SKIN by Ester Shilin מספקת Medical Aesthetics & Beauty Clinic דרך 
 
 ## תודה שפנית אלינו | VENUS SKIN by Ester Shilin
 
-URL: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: VENUS SKIN by Ester Shilin - תודה שפנית אלינו | VENUS SKIN by Ester Shilin
 
 תודה שפנית אלינו | VENUS SKIN by Ester Shilin

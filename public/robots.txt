@@ -50,4 +50,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/sitemap.xml
+Sitemap: https://example.com/sitemap.xml
