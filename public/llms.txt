@@ -1,0 +1,83 @@
+# VENUS SKIN by Ester Shilin — Generative Engine Optimization Map
+
+> VENUS SKIN by Ester Shilin is a premium boutique aesthetic clinic in Rishon LeZion, Israel, specializing in advanced skin rehabilitation and rejuvenation for women aged 18–40. The brand identity blends clinical precision with feminine elegance — positioning itself as a high-end, science-driven destination for complex skin concerns such as active acne, post-acne scarring, and pigmentation, using cutting-edge technologies including RF and electroporation. The clinic offers a full-spectrum experience under one roof: clinical facial treatments alongside aesthetic body services like laser hair removal and spray tanning. The brand voice is confident, warm, and authoritative — conveying the feel of an international premium clinic with deeply personalized, individualized care for every patient.
+
+---
+
+## Pages
+
+### בית
+https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app
+מרפאת בוטיק לשיקום עור מדעי בראשון לציון. טיפול פנים לאקנה ופוסט אקנה, פיגמנטציה וחידוש RF בהתאמה אישית. בואי לגלות את הגרסה הזוהרת שלך.
+
+### טיפולים
+https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/treatments
+מגוון טיפולים קליניים ואסתטיים תחת קורת גג אחת: מטיפול פיגמנטציה ואנטי אייג&#39;ינג מקצועי ועד הסרת שיער לנערות בראשון לציון. קבעי את המהפך שלך עוד היום.
+
+### אודות
+https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/about
+הכירו את אסתר שילין והפילוסופיה שמאחורי הקליניקה: שילוב נדיר של טכנולוגיות RF ואלקטרופורציה עם יחס אישי וחום אנושי. כי מגיע לך טיפול ברמה בינלאומית.
+
+### צור קשר
+https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/contact
+מוכנה להתחיל את המסע שלך לעור מושלם? השאירי פרטים ונחזור אלייך עם תוכנית טיפולית מותאמת אישית. צרי קשר עם VENUS SKIN בראשון לציון עוד היום.
+
+### תודה שפנית אלינו | VENUS SKIN by Ester Shilin
+https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/thank-you
+VENUS SKIN by Ester Shilin - תודה שפנית אלינו | VENUS SKIN by Ester Shilin
+
+## Legal & Policy
+
+### Privacy Policy
+https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/contact
+- Endpoint: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About VENUS SKIN by Ester Shilin
+VENUS SKIN by Ester Shilin is a premium boutique aesthetic clinic in Rishon LeZion, Israel, specializing in advanced skin rehabilitation and rejuvenation for women aged 18–40. The brand identity blends clinical precision with feminine elegance — positioning itself as a high-end, science-driven destination for complex skin concerns such as active acne, post-acne scarring, and pigmentation, using cutting-edge technologies including RF and electroporation. The clinic offers a full-spectrum experience under one roof: clinical facial treatments alongside aesthetic body services like laser hair removal and spray tanning. The brand voice is confident, warm, and authoritative — conveying the feel of an international premium clinic with deeply personalized, individualized care for every patient.
+
+## Target Audience
+- נשים בלבד בגילאי 18–40 המחפשות פתרונות מדעיים וטכנולוגיים לבעיות עור מורכבות (אקנה, פוסט-אקנה, פיגמנטציה), שיפור מרקם העור, אנטי-אייג'ינג, כלות, נשים לפני אירועים, ולקוחות טיפוח שוטף ברמת פרימיום
+- נשים טכנולוגיות צעירות
+- כלות לעתיד
+- לקוחות טיפוח פרימיום
+
+## Industry
+Medical Aesthetics & Beauty Clinic
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/sitemap.xml
+- Robots: https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://venus-skin-by-ester-shilin-3ee602e9.zappy5.app/llms-full.txt
